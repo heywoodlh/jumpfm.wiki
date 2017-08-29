@@ -75,10 +75,7 @@ The default keybindings can be configured by editing the keybinding file. Not al
 | home |  go to start |  
 | end |  go to end |  
 | enter |  enter folder / open file |  
-| backspace |  up the directory tree |  
-| ctrl + home |  go to home directory |  
-| ctrl + right |  open directory in right panel |  
-| ctrl + left |  open directory in left panel |  
+| backspace |  up the directory tree |    
 | alt + left |  go to previous directory |  
 | alt + right |  go to next directory | 
 * Holding the shift key while navigating also triggers file selection.
@@ -97,7 +94,7 @@ The default keybindings can be configured by editing the keybinding file. Not al
 | ----- |
 
 
-| del |  Delete selected files |  
+| fn + del |  Delete selected files |  
 | F4 |  Edit file |  
 | Shift + F4 |  New File |  
 | F7 |  New Folder |  
@@ -132,9 +129,7 @@ The default keybindings can be configured by editing the keybinding file. Not al
 | ----- |
 
 
-| ctrl + g |  Create a public gist from selected files |  
-| ctrl + = |  Increase font size |  
-| ctrl + - |  Decrease font size |  
+| ctrl + g |  Create a public gist from selected files |    
 | ctrl + 0 |  Reset font size | 
 
 ###  __ Settings 

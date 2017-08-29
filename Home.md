@@ -19,7 +19,7 @@ Press `j` to jump directly to your favorites folders. No manual bookmarking is n
 
 ###  __ Git Awareness 
 
-Files are displayed according to thier git status. 
+Files are displayed according to their git status. 
 
 ![plugins][3]
 
@@ -49,7 +49,7 @@ Press `ctrl + g` to create instant gist from selected files.
 
 __
 
-Instant gists are public !!! don't gist your private ssh key or any other private information.
+Instant gists are public !!! Don't gist your private ssh key or any other private information.
 
 __
 
@@ -57,13 +57,14 @@ There are no confirmation dialogs in JumpFm, whenever you hit the `DEL` key a fi
 
 ###  __ Key Bindings
 
-The default keybindings can be configured by editing tde keybinding file. Not all keybindings are available in filter mode.
+The default keybindings can be configured by editing the keybinding file. Not all keybindings are available in filter mode.
 
 #### Default Bindings
 
 ##### Navigation
 
 | ----- |
+
 | j |  Open the jump dialog |  
 | down / [ |  Down |  
 | page down / ctrl + [ |  Page down |  
@@ -85,6 +86,8 @@ The default keybindings can be configured by editing tde keybinding file. Not al
 ##### Selection
 
 | ----- |
+
+
 | space |  Toggle selection |  
 | ctrl + a |  Select all |  
 | esc |  Clear selection | 
@@ -92,6 +95,8 @@ The default keybindings can be configured by editing tde keybinding file. Not al
 ##### File Operations
 
 | ----- |
+
+
 | del |  Delete selected files |  
 | F4 |  Edit file |  
 | Shift + F4 |  New File |  
@@ -107,12 +112,16 @@ The default keybindings can be configured by editing tde keybinding file. Not al
 ##### Panels
 
 | ----- |
+
+
 | tab |  Switch panel |  
 | s |  Swap panels | 
 
 ##### Filters
 
 | ----- |
+
+
 | f |  Enter filter mode |  
 | l |  Use selected files extension as a filter |  
 | h |  Toggle hidden mode |  
@@ -121,6 +130,8 @@ The default keybindings can be configured by editing tde keybinding file. Not al
 ##### Miscellaneous
 
 | ----- |
+
+
 | ctrl + g |  Create a public gist from selected files |  
 | ctrl + = |  Increase font size |  
 | ctrl + - |  Decrease font size |  
